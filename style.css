@@ -1,0 +1,583 @@
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css');
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-straight/css/uicons-solid-straight.css');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    
+    font-family: "Alegreya Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 17px;
+    top: 0px;
+}
+
+
+
+
+.page1{
+    background: linear-gradient(rgba(0, 0, 0, 0.433)), url(img/drew-coffman-1872.jpg) center / cover;
+    width: 100%;
+    height: 100vh;
+    
+    
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    background: transparent;
+    top: 0px;
+    left: 0px;
+    z-index: 10000;
+
+    background: black;
+    background: rgba(0,0,0,0.9);
+    background: linear-gradient(to right, #000, #333);
+
+    
+    
+    
+    width: 100%;
+}
+
+
+
+
+
+ul{
+    display: flex;
+    margin-top: 30px;
+    margin-right: 150px;
+    
+    
+}
+
+ul li{
+    list-style: none;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    margin: 0 15px;
+    font-weight: bolder;
+    font-size: larger;
+}
+
+ul li a:hover{
+    color: rgb(207, 185, 95);
+}
+
+.button-home1{
+    border-top: 5px solid rgb(207, 185, 95);
+    padding: 30px 15px 0px 15px;
+}
+
+.page1 .logo img{
+    margin-top: 20px;
+    margin-left: 150px;
+    width: 175px;
+}
+
+
+.content-page1{
+    /* display: flex; */
+    text-align: center;
+    padding-top: 180px;
+}
+
+.content-page1 .p1-page1{
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+
+}
+
+.content-page1 .p2-page1{
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: 400;
+    
+}
+
+.p2-page1-text2{
+    color: #fff;
+    margin-bottom: 40px;
+    font-size: 25px;
+    font-weight: 400;
+
+}
+
+
+.content-page1 h1{
+    color: #fff;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 80px;
+    font-weight: 300;
+
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+
+}
+
+.buttom-page1{
+    
+    
+}
+
+.buttom-page1 button{
+    color: #fff;
+    font-weight: bold;
+    
+}
+
+.buttom-page1 button:hover{
+    background-color: #fff;
+    color: black;
+    transition-duration: 0.2s;
+}
+
+.buttonpage1-one{
+    background-color: rgb(158, 139, 68);
+    border: none;
+    border-radius: 6px;
+    margin-right: 2px;
+    padding: 18px 25px;
+}
+
+
+.buttonpage1-two{
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 6px;
+    margin-left: 2px;
+    padding: 16px 23px;
+}
+
+
+
+.from1-fixed{
+    width: 40px;
+    height: 80px;
+    background-color: #f0ebeb;
+    display: flex;
+    position: fixed;
+    top: 200px;
+    justify-self: end;
+    border-radius: 5px;
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    z-index: 5;
+}
+
+
+.from1-fixed img{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30px;
+    margin: auto;
+}
+
+
+
+
+
+
+.mouse {
+background: #111;
+overflow: hidden;
+position: absolute;
+left: 50%;
+top: 85%;
+width: 24px;
+margin: -12px;
+height: 50px;
+border: 2px solid white;
+border-radius: 30px;
+opacity: 0.3;
+}
+
+.mouse:after {
+display: block;
+content: "";
+position: absolute;
+left: 12px;
+top: 10px;
+width: 4px;
+height: 4px;
+margin-left: -3px;
+background-color: white;
+border-radius: 2px;
+animation: mouse-wheel 2.5s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+}
+
+@keyframes mouse-wheel {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  30% {
+    transform: translateY(0);
+    height: 4px;
+  }
+  50% {
+    transform: translateY(0);
+    height: 20px;
+  }
+  70% {
+    transform: translateY(15px);
+    height: 4px;
+    opacity: 1;
+  }
+  90% {
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(15px);
+    opacity: 0;
+  }
+}
+
+
+
+
+
+
+                                      /* page2 */
+
+
+.page2{
+    margin-top: 100px;
+    margin-left: 150px;
+    display: flex;
+}
+
+
+.page2img img{
+    width: 600px;
+}
+
+.page2-content1{
+    margin-left: 85px;
+    margin-top: 100px;
+}
+
+.page2-content1 p{
+    padding: 40px 0px;
+}
+
+
+.page2-content1 h3{
+    padding: 5px 0px;
+    font-weight: 500;
+}
+
+.page2{
+    margin-bottom: 100px;
+}
+
+
+
+
+/*                                        page Tree                   */
+
+
+.page3{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px;
+    padding: 100px;
+    margin-bottom: 100px;
+    background-color: rgb(240, 240, 240);
+}
+
+.page3-content{
+    margin-left: 85px;
+    align-self: center;
+}
+
+
+.page3-img img{
+    width: 600px;
+    
+}
+
+.page3-img{
+    margin-left: 80px;
+}
+
+.page3-content h2{
+    margin-bottom: 40px;
+    font-size: 35px;
+    font-weight: 400;
+}
+
+.page3-content p{
+    line-height: 20px;
+}
+
+
+
+/*                                           Page Four                        */
+
+.page4{
+    margin-top: 30px;
+    margin-bottom: 100px;
+
+}
+
+.page4-content1{
+    text-align: center;
+}
+
+.page4-content1 h2{
+    margin-bottom: 30px;
+}
+
+.page4-content1 p{
+    margin-bottom: 70px;
+}
+
+
+.page4-content2{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.page4-content2 h2{
+    margin: 25px 0px;
+    font-weight: 400;
+}
+
+.page4-content2 p{
+    line-height: 30px;
+}
+
+.page4-content2 img{
+    width: 400px;
+}
+
+.page4-img1{
+    width: 400px;
+}
+
+.page4-img2{
+    width: 400px;
+    margin: 0px 40px;
+}
+
+.page4-img3{
+    width: 400px; 
+}
+
+
+
+
+
+
+/*                                        Page Five                          */
+
+
+
+.page5{
+    margin-top: 100px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-bottom: 100px;
+    background-color: #eeeeee;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+
+
+.page5-content1 h1{
+    padding-bottom: 40px;
+    font-weight: 400;
+}
+
+.page5-content1-p{
+    padding-bottom: 50px;
+    
+    line-height: 29px;
+}
+
+
+
+
+
+
+.page5-icons{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+.page5-icons i{
+    background-color: bisque;
+    border-radius: 50px;
+    width: 20px;
+    margin: 10px 0px;
+}
+
+
+.page5-icons1 , .page5-icons2, .page5-icons3, .page5-icons4{
+    display: flex;
+    align-items: center;
+}
+
+.page5-icons span{
+    padding: 0px 12px;
+}
+
+
+
+
+/*                                 page Six                       */
+
+
+
+.page6{
+
+}
+
+
+.page6-content1{
+    width: 100%;
+    padding: 0px 50px;
+    height: 460px;
+    background-color: #37342e;
+    display: flex;
+    padding-top: 50px;
+    
+}
+
+.page6-content1 h3{
+    color: #e2e2e2;
+    padding-bottom: 20px;
+    font-weight: 400;
+
+}
+
+.page6-content1 p{
+    color: #b3b3b3;
+    font-weight: 300;
+
+}
+
+
+
+.page6-content1-1, .page6-content1-2, .page6-content1-3, .page6-content1-4{
+    width: 100%;
+    justify-content: center;
+    
+}
+
+
+.page6-content1-1 p{
+    line-height: 30px;
+}
+
+.page6-content1-2 p,.page6-content1-3 p{
+    
+    padding: 10px 0px;
+
+}
+
+.page6-content1-2 hr, .page6-content1-3 hr, .page6-icons hr{
+    width: 300px;
+    border-color: #868686;
+    border-width: 1px;
+    
+}
+
+
+
+
+.page6-icons{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+.page6-icons i{
+    background-color: bisque;
+    border-radius: 50px;
+    width: 20px;
+    margin: 10px 0px;
+}
+
+
+.page6-icons1 , .page6-icons2, .page6-icons3, .page6-icons4{
+    display: flex;
+    align-items: center;
+    
+}
+
+.page6-icons span{
+    padding: 0px 12px;
+}
+
+
+.page6-icons{
+    background: url(img/contact-details-map.png) center;
+    background-repeat: no-repeat;
+    
+}
+
+.page6-icons1, .page6-icons2, .page6-icons3, .page6-icons4{
+    padding: 10px 0px;
+    
+}
+
+.page6-content2{
+    width: 100%;
+    height: 300px;
+    background-color: #2d2d2d;
+    
+    
+}
+
+.page6-img{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.page6-content2pp{
+    display: flex;
+    justify-content: center;
+    color: #868686;
+    padding-top: 35px;
+}
+
+.page6-content2-icons2{
+    text-align: center;
+    padding-top: 30px;
+}
+
+.page6-content2-icons2 i{
+    padding: 10px 15px;
+    background-color:  rgba(158, 139, 68, 0.6);
+    border-radius: 50%;
+}
+
